@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamGrid — YouTube Clone</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <div class="header__group header__group--left">
+      <button class="icon-btn header__hamburger" aria-label="Menu">
+        <span class="material-icons-round">menu</span>
+      </button>
+      <a href="#" class="logo" aria-label="StreamGrid Home">
+        <span class="logo__play">▶</span>
+        <span class="logo__text">StreamGrid</span>
+      </a>
+    </div>
+
+    <div class="header__group header__group--center">
+      <div class="search-bar">
+        <input class="search-bar__input" type="search" placeholder="Buscar vídeos, canais, tópicos…" aria-label="Pesquisar" />
+        <button class="search-bar__btn" aria-label="Pesquisar">
+          <span class="material-icons-round">search</span>
+        </button>
+      </div>
+      <button class="icon-btn search-bar__voice" aria-label="Pesquisa por voz">
+        <span class="material-icons-round">mic</span>
+      </button>
+    </div>
+
+    <div class="header__group header__group--right">
+      <button class="icon-btn" aria-label="Criar vídeo">
+        <span class="material-icons-round">add_circle_outline</span>
+      </button>
+      <button class="icon-btn" aria-label="Notificações">
+        <span class="material-icons-round">notifications_none</span>
+        <span class="badge">3</span>
+      </button>
+      <button class="avatar-btn" aria-label="Perfil">
+        <img src="https://i.pravatar.cc/36?img=47" alt="Avatar" class="avatar" />
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== LAYOUT WRAPPER ===================== -->
+  <div class="layout">
+
+    <!-- ============ SIDEBAR ============ -->
+    <aside class="sidebar">
+      <nav class="sidebar__nav">
+
+        <ul class="sidebar__section">
+          <li class="sidebar__item sidebar__item--active">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">home</span>
+              <span>Início</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">explore</span>
+              <span>Explorar</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">subscriptions</span>
+              <span>Inscrições</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="sidebar__divider"></div>
+
+        <ul class="sidebar__section">
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">video_library</span>
+              <span>Biblioteca</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">history</span>
+              <span>Histórico</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">watch_later</span>
+              <span>Assistir depois</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">thumb_up</span>
+              <span>Curtidos</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="sidebar__divider"></div>
+
+        <p class="sidebar__heading">INSCRIÇÕES</p>
+        <ul class="sidebar__section">
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <img src="https://i.pravatar.cc/24?img=10" alt="DIO" class="sidebar__avatar" />
+              <span>DIO</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <img src="https://i.pravatar.cc/24?img=12" alt="Rocketseat" class="sidebar__avatar" />
+              <span>Rocketseat</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <img src="https://i.pravatar.cc/24?img=15" alt="Alura" class="sidebar__avatar" />
+              <span>Alura</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <img src="https://i.pravatar.cc/24?img=20" alt="Código Fonte TV" class="sidebar__avatar" />
+              <span>Código Fonte TV</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <img src="https://i.pravatar.cc/24?img=22" alt="Filipe Deschamps" class="sidebar__avatar" />
+              <span>Filipe Deschamps</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="sidebar__divider"></div>
+
+        <p class="sidebar__heading">EXPLORAR</p>
+        <ul class="sidebar__section">
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">whatshot</span>
+              <span>Em alta</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">music_note</span>
+              <span>Música</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">sports_esports</span>
+              <span>Jogos</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">newspaper</span>
+              <span>Notícias</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">emoji_events</span>
+              <span>Esportes</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="sidebar__divider"></div>
+
+        <ul class="sidebar__section sidebar__section--footer">
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">settings</span>
+              <span>Configurações</span>
+            </a>
+          </li>
+          <li class="sidebar__item">
+            <a href="#" class="sidebar__link">
+              <span class="material-icons-round">help_outline</span>
+              <span>Ajuda</span>
+            </a>
+          </li>
+        </ul>
+
+        <p class="sidebar__footer-text">
+          Sobre · Imprensa · Direitos autorais<br>
+          Termos · Privacidade · Segurança<br>
+          © 2024 StreamGrid / Google LLC
+        </p>
+
+      </nav>
+    </aside>
+
+    <!-- ============ MAIN ============ -->
+    <main class="main">
+
+      <!-- Chips -->
+      <div class="chips-bar">
+        <div class="chips-scroll">
+          <button class="chip chip--active">Tudo</button>
+          <button class="chip">Para você</button>
+          <button class="chip">Front-end</button>
+          <button class="chip">JavaScript</button>
+          <button class="chip">React</button>
+          <button class="chip">Node.js</button>
+          <button class="chip">CSS</button>
+          <button class="chip">Python</button>
+          <button class="chip">Machine Learning</button>
+          <button class="chip">Cloud</button>
+          <button class="chip">DevOps</button>
+          <button class="chip">Banco de Dados</button>
+          <button class="chip">Mobile</button>
+          <button class="chip">Carreira</button>
+        </div>
+      </div>
+
+      <!-- ======== VIDEO GRID ======== -->
+      <section class="video-grid">
+
+        <!-- FEATURED (span 2 cols) -->
+        <article class="video-card video-card--featured">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/feat/800/450" alt="Semana Front-end Dia 01" loading="lazy" />
+              <span class="video-card__duration">1:23:45</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn">
+                  <span class="material-icons-round">play_arrow</span>
+                </div>
+              </div>
+              <span class="video-card__live-badge">AO VIVO</span>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/40?img=10" alt="DIO" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title">
+                <a href="#">Semana Front-end | Dia 01: Construindo uma Landing Page no Mundo Invertido com HTML e CSS</a>
+              </h3>
+              <p class="video-card__channel"><a href="#">DIO</a> <span class="video-card__verified" title="Verificado">✓</span></p>
+              <p class="video-card__stats">28 mil visualizações · há 2 anos</p>
+              <p class="video-card__desc">Inicie uma aventura imersiva no mundo do Front-end com HTML e CSS. Criaremos uma landing page com a temática da série Stranger Things, implementando um theme switcher light/dark.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt2/480/270" alt="Machine Learning Avançado" loading="lazy" />
+              <span class="video-card__duration">2:04:12</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=11" alt="DigitalInnovationOne" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Machine Learning Avançado - Fast Track | EY Fast Track Specialist</a></h3>
+              <p class="video-card__channel"><a href="#">DigitalInnovationOne</a></p>
+              <p class="video-card__stats">1,7 mil visualizações · há 4 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt3/480/270" alt="Scrum Talks" loading="lazy" />
+              <span class="video-card__duration">45:30</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=12" alt="DigitalInnovationOne" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Scrum Talks | Aprenda Scrum de forma prática e aplicada em projetos reais</a></h3>
+              <p class="video-card__channel"><a href="#">DigitalInnovationOne</a></p>
+              <p class="video-card__stats">1,6 mil visualizações · há 3 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt4/480/270" alt="Project Planning" loading="lazy" />
+              <span class="video-card__duration">1:05:20</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=13" alt="DigitalInnovationOne" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Global Skills #2 - Project Planning | Domine o gerenciamento de projetos</a></h3>
+              <p class="video-card__channel"><a href="#">DigitalInnovationOne</a></p>
+              <p class="video-card__stats">971 visualizações · há 5 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt5/480/270" alt="Python do ZERO" loading="lazy" />
+              <span class="video-card__duration">58:14</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=14" alt="DigitalInnovationOne" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Como aprender Python do ZERO | Guia completo para iniciantes em programação</a></h3>
+              <p class="video-card__channel"><a href="#">DigitalInnovationOne</a></p>
+              <p class="video-card__stats">711 visualizações · há 6 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt6/480/270" alt="Ciência de Dados" loading="lazy" />
+              <span class="video-card__duration">1:45:02</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=15" alt="DigitalInnovationOne" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Geração Tech Unimed-BH | Ciência de Dados na prática com projetos reais</a></h3>
+              <p class="video-card__channel"><a href="#">DigitalInnovationOne</a></p>
+              <p class="video-card__stats">2,1 mil visualizações · há 2 dias</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- WIDE CARD (span full row) -->
+        <article class="video-card video-card--wide">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/wide1/800/200" alt="React na Prática" loading="lazy" />
+              <span class="video-card__duration">3:12:40</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/40?img=20" alt="Rocketseat" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">React na Prática: Construindo uma aplicação completa do zero ao deploy em produção</a></h3>
+              <p class="video-card__channel"><a href="#">Rocketseat</a> <span class="video-card__verified">✓</span></p>
+              <p class="video-card__stats">45 mil visualizações · há 1 semana</p>
+              <p class="video-card__desc">Neste curso intensivo você vai construir uma aplicação React completa com autenticação, estado global, testes unitários e deploy automatizado na Vercel.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 8 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt8/480/270" alt="Node.js TypeScript" loading="lazy" />
+              <span class="video-card__duration">2:30:18</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=22" alt="Filipe Deschamps" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Node.js com TypeScript: APIs robustas para aplicações em produção</a></h3>
+              <p class="video-card__channel"><a href="#">Filipe Deschamps</a></p>
+              <p class="video-card__stats">12 mil visualizações · há 2 semanas</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 9 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt9/480/270" alt="CSS Grid e Flexbox" loading="lazy" />
+              <span class="video-card__duration">1:18:55</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=25" alt="Código Fonte TV" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">CSS Grid e Flexbox: Dominando layout moderno de uma vez por todas</a></h3>
+              <p class="video-card__channel"><a href="#">Código Fonte TV</a></p>
+              <p class="video-card__stats">8,4 mil visualizações · há 3 semanas</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 10 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt10/480/270" alt="Docker" loading="lazy" />
+              <span class="video-card__duration">50:27</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=30" alt="Alura" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Docker para Desenvolvedores: Containerize suas aplicações com eficiência</a></h3>
+              <p class="video-card__channel"><a href="#">Alura</a></p>
+              <p class="video-card__stats">6,2 mil visualizações · há 1 mês</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 11 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt11/480/270" alt="Vue.js" loading="lazy" />
+              <span class="video-card__duration">4:00:00</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=33" alt="DIO" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Vue.js do Zero: Aprenda o framework progressivo mais versátil do mercado</a></h3>
+              <p class="video-card__channel"><a href="#">DIO</a></p>
+              <p class="video-card__stats">18 mil visualizações · há 1 mês</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 12 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt12/480/270" alt="Git GitHub" loading="lazy" />
+              <span class="video-card__duration">1:12:08</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=35" alt="Rocketseat" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Git e GitHub para iniciantes: controle de versão do básico ao profissional</a></h3>
+              <p class="video-card__channel"><a href="#">Rocketseat</a></p>
+              <p class="video-card__stats">34 mil visualizações · há 2 meses</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 13 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt13/480/270" alt="Kubernetes" loading="lazy" />
+              <span class="video-card__duration">2:15:33</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=37" alt="Alura" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">Kubernetes na prática: orquestrando containers em ambiente de produção</a></h3>
+              <p class="video-card__channel"><a href="#">Alura</a></p>
+              <p class="video-card__stats">9,3 mil visualizações · há 3 meses</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 14 -->
+        <article class="video-card">
+          <a href="#" class="video-card__thumb-link">
+            <div class="video-card__thumb-wrap">
+              <img class="video-card__thumb" src="https://picsum.photos/seed/yt14/480/270" alt="TypeScript do Zero" loading="lazy" />
+              <span class="video-card__duration">3:40:00</span>
+              <div class="video-card__play-overlay">
+                <div class="video-card__play-btn"><span class="material-icons-round">play_arrow</span></div>
+              </div>
+            </div>
+          </a>
+          <div class="video-card__info">
+            <a href="#" class="video-card__ch-avatar-link">
+              <img class="video-card__ch-avatar" src="https://i.pravatar.cc/36?img=40" alt="DIO" />
+            </a>
+            <div class="video-card__meta">
+              <h3 class="video-card__title"><a href="#">TypeScript do Zero: tipagem estática para JavaScript moderno e profissional</a></h3>
+              <p class="video-card__channel"><a href="#">DIO</a></p>
+              <p class="video-card__stats">22 mil visualizações · há 4 meses</p>
+            </div>
+          </div>
+        </article>
+
+      </section><!-- /video-grid -->
+    </main>
+
+  </div><!-- /layout -->
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
